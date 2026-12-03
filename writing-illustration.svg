@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+  <g opacity=".42">
+    <path d="M92 54 238 38l22 184-146 17L92 54Z" fill="#0c4a6e" fill-opacity=".4" stroke="#67e8f9" stroke-opacity=".65" stroke-width="2"/>
+    <path d="m117 88 104-11M120 111l108-12M123 134l83-9M126 157l68-8" stroke="#38bdf8" stroke-linecap="round" stroke-opacity=".7" stroke-width="3"/>
+    <path d="m271 63 17 10-75 127-17-10 75-127Z" fill="#22d3ee" fill-opacity=".7" stroke="#a5f3fc" stroke-width="2"/>
+    <path d="m196 190-4 30 21-20-17-10Z" fill="#67e8f9" fill-opacity=".8"/>
+    <path d="M92 192h169a12 12 0 0 1 12 12v91a12 12 0 0 1-12 12H92a12 12 0 0 1-12-12v-91a12 12 0 0 1 12-12Z" fill="#082f49" fill-opacity=".68" stroke="#38bdf8" stroke-opacity=".75" stroke-width="2"/>
+    <path d="m82 205 84 68a18 18 0 0 0 23 0l84-68M82 302l65-56m126 56-65-56" stroke="#67e8f9" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".78" stroke-width="2"/>
+    <circle cx="294" cy="111" r="4" fill="#67e8f9"/>
+    <path d="M49 103c18-15 38-15 56 0m-49 14c14-11 28-11 42 0" stroke="#22d3ee" stroke-linecap="round" stroke-opacity=".55" stroke-width="2"/>
+  </g>
+</svg>
