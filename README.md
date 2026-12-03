@@ -1,8 +1,10 @@
-# ToneShift ✦
+# ✨ ToneShift
 
 > **Shift the tone without losing your point.**
 
-ToneShift is a modular web application that uses the Google Gemini API to intelligently rewrite your messages — emails, Slack replies, support escalations, academic requests, boundary-setting notes — across multiple tones while always preserving your core ask.
+ToneShift is a modular web application that uses the Google Gemini API to intelligently rewrite your messages — emails, Slack replies, support escalations, academic requests, boundary-setting notes — across multiple tones while always preserving your core ask. Built during the **AWS re:Invent Watch and Build Party Jalandhar 2026 & MLH Hack Days** at **Lovely Professional University (LPU)**, **ToneShift** is a lightweight, glassmorphic communication assistant powered by **Google Gemini API integration** (`gemini-4-hydrogen` / `gemini-3.5-flash-lite`) paired with **HTML5, CSS3, and vanilla JavaScript** on the frontend. Paste a rough draft—for an email, Slack reply, support escalation, academic request, or boundary note—add optional reply context or a screenshot, pick your domain and tones, and generate structured variants complete with **Why It Works** insights, **Misread Risk** warnings, and one-click **Quick Tweaks**. 🏆
+
+--- 
 
 ---
 
